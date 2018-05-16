@@ -1,0 +1,1 @@
+This project is to create a program to create and manage Dungeons and Dragons (and possibly other table-top games) characters.
