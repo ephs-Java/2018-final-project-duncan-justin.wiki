@@ -1,0 +1,1 @@
+Our goal for week one is to create all variable management classes, and to learn and begin to implement GUI elements (preferably from the Swing packages).
